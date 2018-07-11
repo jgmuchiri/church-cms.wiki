@@ -25,7 +25,8 @@ jobsController@store']);`
 
 To enforce permission in controllers (/app/Http/Controllers )
 
-```$this->middleware('permission:create-job',['only'=>['store']]);
+```php
+$this->middleware('permission:create-job',['only'=>['store']]);
 $this->middleware('permission:read-job',['only'=>['index','show']]);
 $this->middleware('permission:update-job',['only'=>['edit','update']]);
 $this->middleware('permission:delete-job',['only'=>['destroy']]);
@@ -37,7 +38,8 @@ if(\Trust::can('create-job'){
 
 To enforce permission in views (/resources/views )
 
-```@permission('create-job')
+```
+@permission('create-job')
 //your code here
 @endpermission
 OR

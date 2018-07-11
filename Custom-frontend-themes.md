@@ -7,7 +7,7 @@
 * Name of the active theme.
 
 ## Theme structure
-
+![](https://snag.gy/FH2CnQ.jpg)
 * Theme name MUST NOT contain spaces or special characters.
 * Preferably, use one word to name your theme.
 * Required files: `index.blade.php` , `info.txt` , `screenshot.png`

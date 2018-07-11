@@ -28,9 +28,3 @@ http://ccms.amdtllc.com
 Admin: admin@admin.com/password
 User: user@user.com/password
 
-## Requirements
-Please note this is a Laravel based script and some knowledge on Laravel maybe required to install. We do offer installation support at a fee.
-* Composer (https://composer.org)
-* PHP >7.1.3 
-* MySQL >5.6
-* SSH or terminal access

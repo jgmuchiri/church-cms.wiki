@@ -1,7 +1,8 @@
 ## Version 3.1 | 12 Jul. 2018
 
-* New backend theme
+* New backend look
 * Removed compiled assets (no longer require NPM)
+* Updated default theme template
 * Bug fixes
 * Improvements
 
